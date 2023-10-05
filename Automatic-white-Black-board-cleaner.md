@@ -1,4 +1,5 @@
 # Need Statement
+A Belagavi based college need automatic or semiautomatic White/Black Board cleaner to reduce Human work and time.
 |Sl.no|Question|Answer|Objective|Function|Constraints|
 |-----|--------|------|---------|-----------|--------|
 1 | which would you   like wipe cleaning or duster cleaning ? | wipe cleaning |   | yes |  
