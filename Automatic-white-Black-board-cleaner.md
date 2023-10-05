@@ -1,3 +1,14 @@
 # Need Statement
 |Sl.no|Question|Answer|Objective|constraints|Function|
 |-----|--------|------|---------|-----------|--------|
+1 | which would you   like wipe cleaning or duster cleaning ? | wipe cleaning |   | yes |  
+2 | how many board   cleaners do you want ? | 10 |   |   | yes
+3 | what's your budget ? | 2500rs |   |   | yes
+4 | should the machine   has to be automatic or semiautomatic? | automatic | yes |   |  
+5 | what's the size of   the board ? | 24"X48" |   |   | yes
+6 | what's the maximum   time it should take for cleaning? | 5-10seconds |   |   | yes
+7 | which type of   indicator? | alarm | yes |   |  
+8 | would you like to   include water cleaning feature in it ? | yes | yes |   |  
+9 | do you want a sensor   in it ? | yes | yes |   |  
+10 | we could increase the   price to 3000rs | yes |   |   | yes
+11 | at what time the   alarm should ring? | at starting &   after cleaning |   | yes |  
