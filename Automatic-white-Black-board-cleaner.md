@@ -1,5 +1,5 @@
 # Need Statement
-|Sl.no|Question|Answer|Objective|constraints|Function|
+|Sl.no|Question|Answer|Objective|Function|Constraints|
 |-----|--------|------|---------|-----------|--------|
 1 | which would you   like wipe cleaning or duster cleaning ? | wipe cleaning |   | yes |  
 2 | how many board   cleaners do you want ? | 10 |   |   | yes
