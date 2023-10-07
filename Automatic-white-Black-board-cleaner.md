@@ -15,3 +15,9 @@ A Belagavi based college need automatic or semiautomatic White/Black Board clean
 9 | do you want a sensor   in it ? | yes | yes |   |  
 10 | we could increase the   price to 3000rs | yes |   |   | yes
 11 | at what time the   alarm should ring? | at starting &   after cleaning |   | yes |  
+## 1.2 Identifying Client's Objectives
+_Step 1: Prepare a list of design objectives_
+|Sl No|Objectives|
+|-----|----------|
+|1|Machine should be Automatic or Semi-automatic|
+|2|
