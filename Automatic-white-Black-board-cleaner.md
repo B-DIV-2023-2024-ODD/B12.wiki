@@ -4,7 +4,7 @@ A Belagavi based college need automatic or semiautomatic White/Black Board clean
                      Table 1: Questions and answers
 |Sl.no|Question|Answer|Objective|Function|Constraints|
 |-----|--------|------|---------|-----------|--------|
-1 | which would you   like wipe cleaning or duster cleaning ? | wipe cleaning |   | yes |  
+1 | what kind of cleaner do you want wipe cleaner or dust cleaner?| wipe cleaner |   | yes |  
 2 | how many board   cleaners do you want ? | 10 |   |   | yes
 3 | what's your budget ? | 2500rs |   |   | yes
 4 | should the machine   has to be automatic or semiautomatic? | automatic | yes |   |  
