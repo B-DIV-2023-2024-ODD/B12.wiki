@@ -14,10 +14,19 @@ A Belagavi based college need automatic or semiautomatic White/Black Board clean
 8 | would you like to   include water cleaning feature in it ? | yes | yes |   |  
 9 | do you want a sensor   in it ? | yes | yes |   |  
 10 | we could increase the   price to 3000rs | yes |   |   | yes
-11 | at what time the   alarm should ring? | at starting &   after cleaning |   | yes |  
+11 | at what time the   alarm should ring? | at starting &   after cleaning |   | yes |
+12 | should the machine be user friendly? | yes | yes | 
+13 | should it easily portable? | yes |yes |
 ## 1.2 Identifying Client's Objectives
 _Step 1: Prepare a list of design objectives_
 |Sl No|Objectives|
 |-----|----------|
 |1|Machine should be Automatic or Semi-automatic|
-|2|
+|2|Machine should be User friendly|
+|3|Machine should be easily portable|
+|4|Machine should have a sensor in it|
+|5|Machine should have water cleaner included in it|
+## Problem definition version 1.1
+_Design a board cleaner which should be automatic or semi-automatic, user friendly, easily portable and it should have a sensor and water cleaning included in it_
+## 1.3 Identify constraints
+_Step 1: Prepare a list of design constraints_
