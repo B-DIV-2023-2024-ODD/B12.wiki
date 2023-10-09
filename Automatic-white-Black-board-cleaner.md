@@ -44,3 +44,8 @@ _Step 1: Prepare a list of design constraints_
 |7|machine should cleaned be once in 15 days|
 ## Problem definition version 1.2
 _Design a board cleaner which should be automatic or semi-automatic, user friendly, easily portable and it should have a sensor and water cleaning included in it. The cost of the machine should be less than 3000 and it should be easily fitted in the board of size 24"*48" inches, the weight the machine should be less than 10 kg and the power requirement of the machine should be less 800 watt, machine should cleaned be once in 15 days and maximum time it should take for cleaning is 5-10 seconds and total number of machine required are 10_
+## 1.4 Establish Functions
+_Step 1: Prepare a list of design functions_
+|Sl No|Function|
+|-----|--------|
+|1|
