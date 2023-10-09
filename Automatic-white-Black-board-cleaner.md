@@ -17,6 +17,9 @@ A Belagavi based college need automatic or semiautomatic White/Black Board clean
 11 | at what time the   alarm should ring? | at starting &   after cleaning |   | yes |
 12 | should the machine be user friendly? | yes | yes | 
 13 | should it easily portable? | yes |yes |
+14 | the weight of the machine should be less than 10 kg | yes the weight of the machine should not more than 10 kg |  |  | yes |
+15 | the power consumption of the machine should be less than 500-800 watt | yes |  |  | yes |
+16 | the machine should cleaned once in 15 days | yes |  |  | yes | 
 ## 1.2 Identifying Client's Objectives
 _Step 1: Prepare a list of design objectives_
 |Sl No|Objectives|
@@ -30,3 +33,7 @@ _Step 1: Prepare a list of design objectives_
 _Design a board cleaner which should be automatic or semi-automatic, user friendly, easily portable and it should have a sensor and water cleaning included in it_
 ## 1.3 Identify constraints
 _Step 1: Prepare a list of design constraints_
+|Sl NO|Constrains|
+|-----|----------|
+|1|
+
