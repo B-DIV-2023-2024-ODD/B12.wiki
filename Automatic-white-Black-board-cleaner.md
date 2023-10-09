@@ -19,7 +19,7 @@ A Belagavi based college need automatic or semiautomatic White/Black Board clean
 13 | should it easily portable? | yes |yes |
 14 | the weight of the machine should be less than 10 kg | yes the weight of the machine should not more than 10 kg |  |  | yes |
 15 | the power consumption of the machine should be less than 500-800 watt | yes |  |  | yes |
-16 | the machine should cleaned once in 15 days | yes |  |  | yes | 
+16 | the machine should cleaned be once in 15 days | yes |  |  | yes | 
 ## 1.2 Identifying Client's Objectives
 _Step 1: Prepare a list of design objectives_
 |Sl No|Objectives|
@@ -35,5 +35,12 @@ _Design a board cleaner which should be automatic or semi-automatic, user friend
 _Step 1: Prepare a list of design constraints_
 |Sl NO|Constrains|
 |-----|----------|
-|1|
-
+|1|total number of board cleaner required are 10|
+|2|the cost of per machine should be less than 3000|
+|3|the size of the board is 24"*48"|
+|4|the maximum time it should take for cleaning is 5-10 seconds|
+|5|the weight of the machine should be less than 10 kg|
+|6|power consumption of the machine should be less than 500-800 watt|
+|7|machine should cleaned be once in 15 days|
+## Problem definition version 1.2
+_Design a board cleaner which should be automatic or semi-automatic, user friendly, easily portable and it should have a sensor and water cleaning included in it. The cost of the machine should be less than 3000 and it should be easily fitted in the board of size 24"*48" inches, the weight the machine should be less than 10 kg and the power requirement of the machine should be less 800 watt, machine should cleaned be once in 15 days and maximum time it should take for cleaning is 5-10 seconds and total number of machine required are 10_
