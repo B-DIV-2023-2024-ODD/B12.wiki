@@ -33,7 +33,7 @@ _Step 1: Prepare a list of design objectives_
 _Design a board cleaner which should be automatic or semi-automatic, user friendly, easily portable and it should have a sensor and water cleaning included in it_
 ## 1.3 Identify constraints
 _Step 1: Prepare a list of design constraints_
-|Sl NO|Constrains|
+|Sl.NO |Constrains|
 |-----|----------|
 |1|total number of board cleaner required are 10|
 |2|the cost of per machine should be less than 3000|
