@@ -52,4 +52,4 @@ _Step 1: Prepare a list of design functions_
 |2|Able to clean Dry case board White board Digital board|
 |3|Cleaning should be done quitely | 
 |4|Allowing user to set specific time for erasing the board 
-|5|It should to controlled by remote and censors 
+|5|It should be controlled by remote and censors 
