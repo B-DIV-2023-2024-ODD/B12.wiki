@@ -37,7 +37,7 @@ _Step 1: Prepare a list of design constraints_
 |-----|----------|
 |1|total number of board cleaner required are 10|
 |2|the cost of per machine should be less than 3000|
-|3|the size of the board is 24"*48"|
+|3|the size of the board should be 24"X48"|
 |4|the maximum time it should take for cleaning is 5-10 seconds|
 |5|the weight of the machine should be less than 10 kg|
 |6|power consumption of the machine should be less than 500-800 watt|
